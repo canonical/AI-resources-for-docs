@@ -71,6 +71,7 @@ However, this requires significantly larger effort.
 
 Finally, there are plenty of opinionated approaches that optimize skills and instructions with AI based on some heuristics inferred from previous experience. Some of them even work.
 
+(meta-approaches)=
 ## Meta approaches
 
 For a brief outline of meta-prompting, see [this IBM article](https://www.ibm.com/think/topics/meta-prompting). The core idea is simple: let the LLM write a new prompt from scratch or optimize a human-written prompt. An example can be found in [this blog post](https://discourse.canonical.com/t/a-bayesian-take-on-prompt-engineering/6752).

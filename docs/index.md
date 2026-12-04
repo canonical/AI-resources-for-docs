@@ -16,6 +16,7 @@ Getting started <tutorial/index>
 Context engineering <context/index>
 Prompt and skill optimization <writing/index>
 Re-usable prompts <prompts/index>
+Skills <skills/index>
 Helper scripts <scripts/index>
 Full toolkits <toolkits/index>
 ```
