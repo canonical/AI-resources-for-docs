@@ -37,7 +37,7 @@ Skills are predefined reusable prompts that the agent invokes when it needs to (
 Instructions are repo-wide prompt files that provide extra details on the whole project or its parts:
 
 - Anthropic:
-  - https://code.claude.com/docs/en/best-practices#write-an-effective-claude-md
+  - https://code.claude.com/docs/en/best-practices#keep-claude-md-short
   - https://code.claude.com/docs/en/claude-directory
 
 - GitHub:

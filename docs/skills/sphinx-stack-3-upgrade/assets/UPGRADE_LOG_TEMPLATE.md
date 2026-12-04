@@ -1,3 +1,5 @@
+<!-- vale off -->
+
 # Sphinx Stack 3.0 upgrade log
 
 Tracking doc for updating this repo's documentation build to Sphinx Stack

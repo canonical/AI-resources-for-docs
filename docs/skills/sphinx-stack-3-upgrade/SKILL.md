@@ -3,6 +3,8 @@ name: sphinx-stack-3-upgrade
 description: "Upgrades Canonical documentation repositories from the extension-based Sphinx Stack or Starter Pack (canonical_sphinx bundle, Furo theme, docs/.sphinx/ layout) to Sphinx Stack 3.0 (unbundled extensions, Ulwazi theme, docs/_dev/ layout). Covers requirements.txt and conf.py changes, GitHub workflows and pymarkdownlnt, Ulwazi html_context and templates, rerediraffe redirects, PDF fixes, stacked PR structure and final verification. Use when asked to upgrade or migrate to Sphinx Stack 3.0, upgrade the starter pack, replace canonical_sphinx, switch from Furo to Ulwazi, or move docs/.sphinx to docs/_dev. Not for routine docs edits in an already-upgraded repo."
 ---
 
+<!-- vale off -->
+
 # Sphinx Stack 3.0 upgrade
 
 Procedural knowledge and known gotchas from two completed real-world
@@ -478,7 +480,7 @@ Run and confirm clean, in roughly this order:
 9. Check for old-path references **outside** the docs tree too (e.g. a
    repo-root `README`).
 10. Stop any leftover `make run` server first; it can make later commands
-    (especially `make linkcheck`) hang.
+    (especially `make linkcheck`) stall.
 11. Re-run the whole checklist on the **final** commit of each branch after
     any late edit, however small. Don't report results from an earlier
     run as current; if something wasn't re-run, say so.
