@@ -257,6 +257,15 @@ documentation checks" → "Markdown lint check" says to configure rules there.
   Ulwazi uses `sections/header.html`, `sections/footer.html`, etc., so a
   bare `_templates/header.html` is no longer included, without any error or
   warning. Check `sections/` in the installed theme for the current names.
+- **Favicon parity can regress silently when moving from `.sphinx/` to the
+  3.0 layout.** A repo can build cleanly while losing the favicon in deployed
+  pages. Check for legacy assets such as `docs/.sphinx/_static/favicon.*` and
+  migrate them to `docs/_static/`. In `docs/conf.py`, set
+  `html_favicon = "_static/favicon.png"` (or the matching extension), and
+  ensure `html_static_path` includes `"_static"` when the repo's config does
+  not already do so. Verify with a local build by checking generated HTML
+  includes a favicon link (`rel="shortcut icon"` or `rel="icon"`), not just
+  by relying on a green build.
 - **`html_context` keys changed substantially.** Diff every key the repo
   currently sets against both upstream's sample `conf.py` and the installed
   theme's `_configure_html_context()` in `ulwazi/__init__.py`. The sample
