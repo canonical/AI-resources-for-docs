@@ -37,7 +37,7 @@ Skills are predefined reusable prompts that the agent invokes when it needs to (
 Instructions are repo-wide prompt files that provide extra details on the whole project or its parts:
 
 - Anthropic:
-  - https://code.claude.com/docs/en/best-practices#write-an-effective-claude-md
+  - https://code.claude.com/docs/en/best-practices#keep-claude-md-short
   - https://code.claude.com/docs/en/claude-directory
 
 - GitHub:
@@ -71,6 +71,7 @@ However, this requires significantly larger effort.
 
 Finally, there are plenty of opinionated approaches that optimize skills and instructions with AI based on some heuristics inferred from previous experience. Some of them even work.
 
+(meta-approaches)=
 ## Meta approaches
 
 For a brief outline of meta-prompting, see [this IBM article](https://www.ibm.com/think/topics/meta-prompting). The core idea is simple: let the LLM write a new prompt from scratch or optimize a human-written prompt. An example can be found in [this blog post](https://discourse.canonical.com/t/a-bayesian-take-on-prompt-engineering/6752).
